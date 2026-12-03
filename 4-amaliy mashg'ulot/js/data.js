@@ -109,7 +109,17 @@ const narxBoyicha = [...mahsulotlar].sort(
     (a, b) => a.narx - b.narx
 );
 
-const engQimmat = mahsulotlar.reduce(
-    (max, taom) => taom.narx > max.narx ? taom : max
+const engQimmatNarx = Math.max(...mahsulotlar.map(taom => taom.narx));
+
+const engQimmat = mahsulotlar.find(
+    taom => taom.narx === engQimmatNarx
 );
+
+const engArzon = mahsulotlar.find(
+    taom => taom.narx === Math.min(...mahsulotlar.map(taom => taom.narx))
+);
+
+const jamiTaomlar = mahsulotlar.length;
+
+const ortachaNarx = jamiNarx / jamiTaomlar;
 
