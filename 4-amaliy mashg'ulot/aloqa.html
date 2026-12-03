@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Baraka Cafe restoranida stol band qilish va biz bilan bog'lanish.">
+    <title>Baraka Cafe — Stol band qilish</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/ui.js" defer></script>
+</head>
+
+<body id="yuqori">
+
+    <header>
+        <h1>Baraka Cafe</h1>
+        <p>Stol band qilish sahifasi</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Bosh sahifa</a></li>
+            <li><a href="batafsil.html">Menyu</a></li>
+            <li><a href="katalog.html">Katalog</a></li>
+            <li><a href="aloqa.html">Aloqa va band qilish</a></li>
+        </ul>
+    </nav>
+
+    <button id="theme-toggle" type="button">Tungi rejim</button>
+
+    <main>
+        <section>
+            <h2>Stol band qilish</h2>
+
+            <p>
+                Hurmatli mehmon! Quyidagi formani to'ldirib,
+                Baraka Cafe'da stol band qilish uchun so'rov yuboring.
+            </p>
+
+            <form id="aloqa-formasi" novalidate>
+
+                <div class="forma-maydoni">
+                    <label for="ism">Ism va familiya:</label>
+                    <input type="text" id="ism" name="ism" placeholder="Ismingizni kiriting" required>
+                    <small class="xato" id="ism-xato"></small>
+                </div>
+
+                <div class="forma-maydoni">
+                    <label for="email">Elektron pochta:</label>
+                    <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+                    <small class="xato" id="email-xato"></small>
+                </div>
+
+                <div class="forma-maydoni">
+                    <label for="telefon">Telefon raqami:</label>
+                    <input type="tel" id="telefon" name="telefon" placeholder="+998901234567" required>
+                    <small class="xato" id="telefon-xato"></small>
+                </div>
+
+                <div class="forma-maydoni">
+                    <label for="sana">Band qilish sanasi:</label>
+                    <input type="date" id="sana" name="sana" required>
+                    <small class="xato" id="sana-xato"></small>
+                </div>
+
+                <div class="forma-maydoni">
+                    <label for="vaqt">Kelish vaqti:</label>
+                    <input type="time" id="vaqt" name="vaqt" required>
+                    <small class="xato" id="vaqt-xato"></small>
+                </div>
+
+                <div class="forma-maydoni">
+                    <label for="mehmon">Mehmonlar soni:</label>
+                    <input type="number" id="mehmon" name="mehmon" min="1" max="30" value="2" required>
+                    <small class="xato" id="mehmon-xato"></small>
+                </div>
+
+                <div class="forma-maydoni">
+                    <label for="joy">Joy turi:</label>
+                    <select id="joy" name="joy" required>
+                        <option value="">Joyni tanlang</option>
+                        <option value="zal">Asosiy zal</option>
+                        <option value="ayvon">Ayvon</option>
+                        <option value="oilaviy">Oilaviy stol</option>
+                    </select>
+                    <small class="xato" id="joy-xato"></small>
+                </div>
+
+                <fieldset>
+                    <legend>Buyurtma turi</legend>
+
+                    <label>
+                        <input type="radio" name="buyurtma" value="joyida" required>
+                        Joyida buyurtma beraman
+                    </label>
+
+                    <label>
+                        <input type="radio" name="buyurtma" value="oldindan">
+                        Taomni oldindan buyurtma qilaman
+                    </label>
+                    <small class="xato" id="buyurtma-xato"></small>
+                </fieldset>
+
+                <div class="forma-maydoni">
+                    <label for="taom">Sevimli taomingiz:</label>
+                    <select id="taom" name="taom">
+                        <option value="tanlanmagan">Hozircha tanlamadim</option>
+                        <option value="osh">Osh</option>
+                        <option value="shivit-oshi">Shivit oshi</option>
+                        <option value="kabob">Kabob</option>
+                        <option value="mastava">Mastava</option>
+                    </select>
+                </div>
+
+                <div class="forma-maydoni">
+                    <label for="izoh">Qo'shimcha izoh:</label>
+                    <textarea id="izoh" name="izoh" rows="5" placeholder="Istaklaringizni yozing..."></textarea>
+                </div>
+
+                <div class="forma-maydoni">
+                    <label>
+                        <input type="checkbox" id="rozilik" name="rozilik" value="ha" required>
+                        Kiritilgan ma'lumotlar to'g'riligini tasdiqlayman.
+                    </label>
+                    <small class="xato" id="rozilik-xato"></small>
+                </div>
+
+                <button type="submit">Stol band qilish</button>
+
+                <p id="muvaffaqiyat"></p>
+
+            </form>
+        </section>
+
+        <aside>
+            <h2>Aloqa ma'lumotlari</h2>
+            <p>Manzil: Urganch shahri, Xorazm viloyati.</p>
+            <p>Telefon: <a href="tel:+998901234567">+998 90 123 45 67</a></p>
+            <p>Email: <a href="mailto:info@example.com">info@example.com</a></p>
+            <p class="izoh">
+                Telefon va email namunaviy.
+            </p>
+        </aside>
+
+        <p><a href="#yuqori">Yuqoriga qaytish ↑</a></p>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Baraka Cafe</p>
+        <p><a href="index.html">Bosh sahifa</a></p>
+        <p><a href="batafsil.html">Menyu</a></p>
+    </footer>
+
+</body>
+</html>

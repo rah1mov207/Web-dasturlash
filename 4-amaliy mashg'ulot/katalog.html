@@ -1,0 +1,93 @@
+
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baraka Cafe — Taomlar katalogi</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/data.js" defer></script>
+    <script src="js/katalog.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Baraka Cafe</h1>
+        <p>Taomlar katalogi</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Bosh sahifa</a></li>
+            <li><a href="batafsil.html">Menyu</a></li>
+            <li><a href="katalog.html">Katalog</a></li>
+            <li><a href="aloqa.html">Aloqa</a></li>
+        </ul>
+    </nav>
+
+    <button id="theme-toggle" type="button">Tungi rejim</button>
+
+    <main>
+        <section>
+            <h2>Bizning taomlarimiz</h2>
+
+            <div class="statistika">
+                <p>Jami taomlar: <span id="jami">0</span></p>
+                <p>O'rtacha narx: <span id="ortacha">0</span> so'm</p>
+                <p>Eng qimmat taom: <span id="eng-qimmat">-</span></p>
+            </div>
+
+            <div class="filtrlar">
+                <input
+                    type="text"
+                    id="qidiruv"
+                    placeholder="Taom nomini qidiring..."
+                >
+
+                <select id="kategoriya">
+                    <option value="barchasi">Barcha kategoriyalar</option>
+                    <option value="milliy taomlar">Milliy taomlar</option>
+                    <option value="pishiriqlar">Pishiriqlar</option>
+                    <option value="sho'rvalar">Sho'rvalar</option>
+                    <option value="ichimliklar">Ichimliklar</option>
+                    <option value="kaboblar">Kaboblar</option>
+                </select>
+
+                <select id="saralash">
+                    <option value="default">Saralash</option>
+                    <option value="arzon">Narx: arzonidan</option>
+                    <option value="qimmat">Narx: qimmatidan</option>
+                    <option value="nom">Nom bo'yicha</option>
+                </select>
+            </div>
+
+            <p>Ko'rsatilayotgan taomlar: <span id="soni">0</span></p>
+
+            <div id="taomlar" class="taomlar-galereyasi"></div>
+
+            <p id="xabar"></p>
+        </section>
+   
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <button id="modal-yopish" type="button">×</button>
+        <img id="modal-rasm" src="" alt="">
+        <h2 id="modal-nom"></h2>
+        <p id="modal-kategoriya"></p>
+        <p id="modal-narx"></p>
+        <p id="modal-holat"></p>
+        <p id="modal-teglar"></p>
+    </div>
+</div>
+
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Baraka Cafe</p>
+    </footer>
+
+<script src="js/ui.js" defer></script>
+</body>
+</html>
